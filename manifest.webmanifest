@@ -1,7 +1,7 @@
 {
  "name": "PrepEaze: Bank PO and Clerk preparation",
  "short_name": "PrepEaze Banking",
- "description": "Practice questions written by PrepEaze, with solutions, and mock tests with the official pattern and the real question mix of IBPS, SBI and RRB exams. Banks do not publish their papers, so these are not past questions. Also here, and marked as such: official aptitude questions of the UPSC Civil Services Preliminary Examination, with UPSC's answers.",
+ "description": "Practice questions written by PrepEaze, with solutions, and mock tests with the official pattern and the real question mix of IBPS, SBI and RRB exams. Banks do not publish their papers, so these are not past questions. Also here, apart from them under Other examinations on the first page: official questions of the UPSC Civil Services Preliminary Examination, with UPSC's answers.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
